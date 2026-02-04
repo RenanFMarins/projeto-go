@@ -1,6 +1,12 @@
 package main
-import "fmt"
+
+import (
+	"fmt"
+	"projeto-go/math"
+)
 
 func main() {
-	fmt.Println("hello world")
+	resultado := math.Soma(1, 1)
+	fmt.Printf("%v", resultado)
 }
+
